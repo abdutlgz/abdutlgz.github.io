@@ -5,8 +5,19 @@ interface Props {
 }
 const {
   title,
-  description = 'Abdulla Toleugazin — PhD candidate in Mathematics at UCF, researching spectral methods and network science.',
+  description = 'Abdulla Toleugazin — PhD candidate in Mathematics (Statistics & Data Science) at UCF. Spectral methods for multilayer networks, statistical validation, and systematic trading research.',
 } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site).toString();
+const person = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Abdulla Toleugazin',
+  jobTitle: 'PhD Candidate in Mathematics',
+  affiliation: { '@type': 'CollegeOrUniversity', name: 'University of Central Florida' },
+  email: 'mailto:abdulla.toleugazin@ucf.edu',
+  url,
+  sameAs: ['https://github.com/abdutlgz', 'https://www.linkedin.com/in/abdutlgz/'],
+};
 ---
 
 <!doctype html>
@@ -15,16 +26,25 @@ const {
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href={url} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <title>{title}</title>
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json" set:html={JSON.stringify(person)} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
   </head>
-  <body class="antialiased bg-white text-slate-800">
+  <body class="antialiased bg-white text-slate-800 dark:bg-slate-950 dark:text-slate-200">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-3 focus:py-2 focus:rounded-md focus:bg-blue-600 focus:text-white">Skip to content</a>
     <slot />
   </body>
 </html>

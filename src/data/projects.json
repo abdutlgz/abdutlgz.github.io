@@ -1,0 +1,46 @@
+{
+  "featured": [
+    {
+      "title": "Spectral Clustering for Multilayer Networks",
+      "kind": "Dissertation research",
+      "summary": "Algorithms that find shared latent structure across heterogeneous network layers, cluster the informative (active) layers, and use them to classify weaker ones, with non-asymptotic guarantees.",
+      "highlights": [
+        "Two-stage method: hollowed Gram embeddings for layer clustering, then group-level subspace aggregation",
+        "Validated in controlled simulations and on MovieLens 25M (8,000 users, genre-conditioned user–movie layers)",
+        "Presented at NetSci 2026 and the 51st NY State Regional Graduate Mathematics Conference"
+      ],
+      "tags": ["Spectral methods", "Network science", "Semi-supervised learning", "MATLAB"],
+      "links": [{ "label": "Code", "href": "https://github.com/abdutlgz/multilayer-clustering" }]
+    },
+    {
+      "title": "8-K Event-Driven Systematic Trading",
+      "kind": "Gator Quant Hacks 2026 · Systematic Trading track",
+      "summary": "A market-neutral strategy that shorts companies after they file acquisition-agreement 8-Ks, found by a pre-registered, multiple-testing-controlled search over 165 event configurations.",
+      "highlights": [
+        "Out-of-sample Sharpe 0.82 net of costs and borrow, chosen on in-sample data only and run once",
+        "Random-date placebo beaten 100 of 100 times; beta to the S&P 500 ≈ 0",
+        "32 pre-registered hypotheses reported, including every failure, with a nine-pitfall statistical audit"
+      ],
+      "tags": ["Python", "Event studies", "Multiple testing", "Backtesting", "Massive API"],
+      "links": [{ "label": "Code & quant note", "href": "https://github.com/abdutlgz/Systematic_trading" }]
+    },
+    {
+      "title": "CutoverGuard",
+      "kind": "Knight Hacks IX · BNY Financial Services & Databricks challenges",
+      "summary": "A record-level cutover gate for financial data migrations on Databricks. It passes good migrations and blocks bad ones, including wrong-owner errors that every totals check misses.",
+      "highlights": [
+        "Verified on 7.5M orders: caught all 811 wrong-owner orders while totals stayed identical",
+        "15-table Lakeflow bronze → silver → gold pipeline ending in a single BLOCKED / READY decision",
+        "The failing gate stops promotion automatically; the corrected migration promotes all 7.5M rows"
+      ],
+      "tags": ["Databricks", "Lakeflow", "SQL", "Python", "Data quality"],
+      "links": [{ "label": "Code", "href": "https://github.com/abdutlgz/CutoverGuard" }]
+    }
+  ],
+  "more": [
+    { "title": "BlueSky NetSci Hackathon", "summary": "Bluesky starter packs as a temporal hypergraph: sparse clustering baselines and pack-centric community detection.", "href": "https://github.com/abdutlgz/BlueSky_NetSci_Hackathon" },
+    { "title": "Medlaunch Graph Challenge", "summary": "MongoDB graph layer for healthcare quality data: edge materialization, traversal queries and similarity-based clustering.", "href": "https://github.com/abdutlgz/medlaunch-graph-challenge" },
+    { "title": "FedProx-Share", "summary": "Federated learning algorithm extending FedProx.", "href": "https://github.com/abdutlgz/FedProx-Share" },
+    { "title": "DIMPLE", "summary": "Directed research with Prof. Marianna Pensky.", "href": "https://github.com/abdutlgz/DIMPLE" }
+  ]
+}
