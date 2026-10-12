@@ -5,8 +5,8 @@
       "kind": "Dissertation research",
       "summary": "Algorithms that find shared latent structure across heterogeneous network layers, cluster the informative (active) layers, and use them to classify weaker ones, with non-asymptotic guarantees.",
       "highlights": [
-        "Two-stage method: hollowed Gram embeddings for layer clustering, then group-level subspace aggregation",
-        "Validated in controlled simulations and on MovieLens 25M (8,000 users, genre-conditioned user–movie layers)",
+        "160-layer MovieLens stress test: adjusted Rand index 0.371 vs. 0.178 for the next-best baseline and 0.062 for all-layer spectral clustering",
+        "Simulations with few wide and many narrow layers: roughly 3–5× lower clustering/classification error than all-layer refinement",
         "Presented at NetSci 2026 and the 51st NY State Regional Graduate Mathematics Conference"
       ],
       "tags": ["Spectral methods", "Network science", "Semi-supervised learning", "MATLAB"],
@@ -38,8 +38,8 @@
     }
   ],
   "more": [
-    { "title": "BlueSky NetSci Hackathon", "summary": "Bluesky starter packs as a temporal hypergraph: sparse clustering baselines and pack-centric community detection.", "href": "https://github.com/abdutlgz/BlueSky_NetSci_Hackathon" },
-    { "title": "Medlaunch Graph Challenge", "summary": "MongoDB graph layer for healthcare quality data: edge materialization, traversal queries and similarity-based clustering.", "href": "https://github.com/abdutlgz/medlaunch-graph-challenge" },
+    { "title": "BlueSky NetSci Hackathon", "summary": "Spectral clustering and Louvain community detection on a starter-pack network reaching 1.8M accounts and 10.6M memberships.", "href": "https://github.com/abdutlgz/BlueSky_NetSci_Hackathon" },
+    { "title": "Medlaunch Graph Challenge", "summary": "Python/PyMongo graph layer over healthcare quality data: reference validation, multi-hop queries, similarity edges, connected components.", "href": "https://github.com/abdutlgz/medlaunch-graph-challenge" },
     { "title": "FedProx-Share", "summary": "Federated learning algorithm extending FedProx.", "href": "https://github.com/abdutlgz/FedProx-Share" },
     { "title": "DIMPLE", "summary": "Directed research with Prof. Marianna Pensky.", "href": "https://github.com/abdutlgz/DIMPLE" }
   ]

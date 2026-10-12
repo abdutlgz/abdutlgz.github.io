@@ -12,14 +12,14 @@ const nav = [
 ];
 
 const skills = [
-  { category: 'Programming', items: ['Python', 'SQL', 'R', 'MATLAB'] },
-  { category: 'Statistics & ML', items: ['Spectral methods', 'Network analysis', 'Statistical inference', 'Multiple-testing control', 'Anomaly detection', 'Semi-supervised learning'] },
-  { category: 'Quant & Data', items: ['Backtesting', 'Event studies', 'Factor attribution', 'Databricks / Lakeflow', 'ETL & data quality', 'MongoDB'] },
-  { category: 'Libraries & Tools', items: ['pandas', 'NumPy', 'SciPy', 'scikit-learn', 'PyTorch', 'Matplotlib', 'Git', 'Jupyter'] },
+  { category: 'Languages & Libraries', items: ['Python', 'pandas', 'NumPy', 'SciPy', 'scikit-learn', 'PyMongo', 'MATLAB', 'R', 'SQL', 'LaTeX'] },
+  { category: 'Methods', items: ['Spectral methods', 'Statistical theory', 'Clustering & classification', 'Network science', 'Graph theory', 'ML evaluation', 'Tree-based methods', 'Multiple-testing control'] },
+  { category: 'Quant & Finance', items: ['Backtesting', 'Event studies', 'Factor attribution', 'Options pricing (Black–Scholes)'] },
+  { category: 'Data & Compute', items: ['Databricks / Lakeflow', 'MongoDB', 'ETL & data quality', 'Git', 'Jupyter', 'Matplotlib', 'Excel', 'CPU/GPU on UCF ARCC cluster'] },
 ];
 ---
 
-<Layout title="Abdulla Toleugazin · Mathematics PhD Candidate, UCF">
+<Layout title="Abdulla Toleugazin · Applied Mathematics PhD Candidate, UCF">
 
   <!-- NAV -->
   <header class="fixed top-0 inset-x-0 z-50 bg-white/85 dark:bg-slate-950/85 backdrop-blur border-b border-slate-200/70 dark:border-slate-800">
@@ -46,7 +46,7 @@ const skills = [
   <!-- HERO -->
   <section id="top" class="bg-slate-900 dark:bg-slate-900/60 pt-32 pb-20 px-6">
     <div class="max-w-5xl mx-auto">
-      <p class="font-mono text-blue-400 text-sm mb-4 tracking-wide">PhD Candidate · Mathematics (Statistics &amp; Data Science) · UCF</p>
+      <p class="font-mono text-blue-400 text-sm mb-4 tracking-wide">PhD Candidate · Applied Mathematics · UCF · Orlando, FL</p>
       <h1 class="text-4xl sm:text-6xl font-bold text-white tracking-tight mb-5">Abdulla Toleugazin</h1>
       <p class="text-slate-300 text-lg max-w-3xl leading-relaxed mb-8">
         I build statistically rigorous methods for messy, structured data: spectral algorithms for
@@ -62,8 +62,8 @@ const skills = [
       <dl class="grid grid-cols-2 sm:grid-cols-4 gap-px rounded-xl overflow-hidden bg-slate-700/60 max-w-3xl">
         <div class="stat"><dt>Focus</dt><dd>Multilayer networks</dd></div>
         <div class="stat"><dt>Talks</dt><dd>NetSci 2026 · NYS GMC</dd></div>
-        <div class="stat"><dt>Now</dt><dd>Project Analyst, BlackMile</dd></div>
-        <div class="stat"><dt>Recent builds</dt><dd>Quant · Data engineering</dd></div>
+        <div class="stat"><dt>Education</dt><dd>UCF · MIPT</dd></div>
+        <div class="stat"><dt>Open to</dt><dd>Quant research · AI/ML research</dd></div>
       </dl>
     </div>
   </section>
@@ -74,24 +74,25 @@ const skills = [
       <h2 class="section-heading md:mb-0">About</h2>
       <div class="md:col-span-2 space-y-4 text-slate-600 dark:text-slate-400 leading-relaxed">
         <p>
-          I'm a PhD candidate in Mathematics (Statistics &amp; Data Science) at the
+          I'm a PhD candidate in Applied Mathematics at the
           <strong class="text-slate-800 dark:text-slate-200">University of Central Florida</strong>, advised by
-          <strong class="text-slate-800 dark:text-slate-200">Prof. Marianna Pensky</strong>.
-          My dissertation focuses on <strong class="text-slate-800 dark:text-slate-200">spectral methods for multilayer networks</strong>:
-          developing algorithms that automatically identify shared latent structure across heterogeneous
-          network layers and leverage it for semi-supervised node classification, backed by
-          non-asymptotic theoretical guarantees.
+          <strong class="text-slate-800 dark:text-slate-200">Prof. Marianna Pensky</strong>, working on network science,
+          graph theory and statistics. My dissertation develops <strong class="text-slate-800 dark:text-slate-200">spectral methods for multilayer networks</strong>:
+          algorithms that find shared latent structure across heterogeneous layers and use it to classify weaker ones,
+          backed by non-asymptotic theoretical guarantees.
         </p>
         <p>
-          I hold an M.S. in Mathematics from UCF (2024). Outside of research I currently work as a
-          <strong class="text-slate-800 dark:text-slate-200">Project Analyst at BlackMile</strong> (Jun 2026–present),
-          applying data-driven methods to real-world business problems. Previously I interned at
-          <strong class="text-slate-800 dark:text-slate-200">Handshake MOVE</strong> as an ML Evaluation Engineer,
-          evaluating large language models on advanced mathematical reasoning tasks.
+          Before UCF I studied Applied Mathematics and Physics at the
+          <strong class="text-slate-800 dark:text-slate-200">Moscow Institute of Physics and Technology (MIPT)</strong>.
+          Alongside research I've worked as an ML evaluation intern at <strong class="text-slate-800 dark:text-slate-200">Handshake MOVE</strong>,
+          stress-testing LLMs on olympiad-level mathematics, and as a data/identity analyst intern at
+          <strong class="text-slate-800 dark:text-slate-200">Black Mile Strategy</strong>, tracing customer identities across legacy systems for a cloud migration.
         </p>
         <p>
           Across projects I care about the same thing: separating what the data supports from what it only appears to
           show. That means pre-registered tests, honest out-of-sample checks, and reporting what didn't work.
+          I'm looking for <strong class="text-slate-800 dark:text-slate-200">quantitative research roles in finance/trading</strong> and
+          <strong class="text-slate-800 dark:text-slate-200">research roles in AI/ML, statistics and optimization</strong>.
         </p>
       </div>
     </div>
@@ -201,17 +202,39 @@ const skills = [
   <!-- EXPERIENCE -->
   <section id="experience" class="py-20 px-6 bg-slate-50 dark:bg-slate-900/40">
     <div class="max-w-5xl mx-auto">
-      <h2 class="section-heading">Experience</h2>
+      <h2 class="section-heading">Experience &amp; Education</h2>
       <div>
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div>
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 mb-1">
-              <h3 class="font-semibold text-slate-900 dark:text-white">BlackMile</h3>
-              <span class="text-sm text-slate-400">Jun 2026 – Present</span>
+              <h3 class="font-semibold text-slate-900 dark:text-white">University of Central Florida</h3>
+              <span class="text-sm text-slate-400">Aug 2022 – Present</span>
             </div>
-            <p class="text-blue-600 dark:text-blue-400 text-sm font-medium mb-2">Project Analyst · Remote</p>
-            <p class="text-slate-600 dark:text-slate-400 text-sm">Applying analytical and data science methods to business intelligence and project delivery at a strategy consulting firm.</p>
+            <p class="text-blue-600 dark:text-blue-400 text-sm font-medium mb-2">Graduate Research Assistant · Orlando, FL</p>
+            <ul class="exp-list">
+              <li>PhD research with Prof. Marianna Pensky on clustering and classification in multilayer networks.</li>
+              <li>Developed a two-stage method that clusters informative layers, estimates their shared latent subspaces, and classifies weaker layers, combining spectral methods with statistical theory.</li>
+              <li>In a 160-layer MovieLens stress test, reached an adjusted Rand index of 0.371 vs. 0.178 for the next-best tested baseline and 0.062 for all-layer spectral clustering.</li>
+              <li>In simulations with a few wide, informative layers and many narrow ones, reduced clustering/classification error by roughly 3–5× versus all-layer refinement.</li>
+              <li>Established non-asymptotic guarantees for exact layer clustering and consistent subspace estimation under stated assumptions.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <div class="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 mb-1">
+              <h3 class="font-semibold text-slate-900 dark:text-white">Black Mile Strategy</h3>
+              <span class="text-sm text-slate-400">Jun 2026 – Sep 2026</span>
+            </div>
+            <p class="text-blue-600 dark:text-blue-400 text-sm font-medium mb-2">Data / Identity Analyst Intern</p>
+            <ul class="exp-list">
+              <li>Supported a national retailer's customer-data modernization: mapped customer identities and traced transaction flows across legacy MDM, CDB, CDM and mainframe systems ahead of a cloud migration.</li>
+              <li>Translated SAS logic for ZIP-code-based location assignment into Python.</li>
+              <li>Produced data-flow documentation and identity-mapping rules used to guide the migration.</li>
+            </ul>
           </div>
         </div>
 
@@ -222,11 +245,10 @@ const skills = [
               <h3 class="font-semibold text-slate-900 dark:text-white">Handshake MOVE</h3>
               <span class="text-sm text-slate-400">Apr 2025 – Apr 2026</span>
             </div>
-            <p class="text-blue-600 dark:text-blue-400 text-sm font-medium mb-2">Machine Learning Evaluation Intern · Remote</p>
-            <ul class="text-slate-600 dark:text-slate-400 text-sm space-y-1.5 list-disc list-outside ml-4">
-              <li>Evaluated LLMs on 500+ advanced math reasoning tasks (IMO/HMMT level); identified systematic failure modes that guided model improvements.</li>
-              <li>Built data processing workflows (Python, pandas, NumPy) reducing manual validation effort by 30%.</li>
-              <li>Refined evaluation metrics with ML engineers, improving model ranking consistency by 12% and human-judgment F1 by 0.10.</li>
+            <p class="text-blue-600 dark:text-blue-400 text-sm font-medium mb-2">ML Evaluation Intern · Remote</p>
+            <ul class="exp-list">
+              <li>Used Python, pandas, NumPy and scikit-learn to organize and validate evaluation data for 500+ advanced mathematical reasoning tasks at IMO/HMMT level.</li>
+              <li>Reviewed LLM-generated solutions, documented recurring logical errors and annotation gaps, and designed adversarial test cases to refine evaluation criteria.</li>
             </ul>
           </div>
         </div>
@@ -238,24 +260,21 @@ const skills = [
               <h3 class="font-semibold text-slate-900 dark:text-white">University of Central Florida</h3>
               <span class="text-sm text-slate-400">Aug 2022 – Present</span>
             </div>
-            <p class="text-blue-600 dark:text-blue-400 text-sm font-medium mb-2">Machine Learning Research Assistant · Orlando, FL</p>
-            <ul class="text-slate-600 dark:text-slate-400 text-sm space-y-1.5 list-disc list-outside ml-4">
-              <li>Developed clustering and anomaly-detection methods for network data, improving detection accuracy by 15% in noisy environments.</li>
-              <li>Designed simulation pipelines to evaluate models across 50+ scenarios.</li>
-              <li>Applied statistical inference and matrix analysis to quantify uncertainty and improve model interpretability.</li>
-              <li>Taught and mentored 100+ students, improving average performance by 10–15%.</li>
+            <p class="text-blue-600 dark:text-blue-400 text-sm font-medium mb-2">Mathematics Instructor / Teaching Assistant</p>
+            <ul class="exp-list">
+              <li>Instructor/TA for Intermediate Algebra, College Algebra, Precalculus and Trigonometry.</li>
+              <li>Led three Calculus I recitations (about 150 students); taught Calculus II and ODE sections (about 50 students).</li>
+              <li>Supported courses with 300–1,500 total enrollment across lectures, office hours, quizzes, exams and grading.</li>
             </ul>
           </div>
         </div>
+      </div>
 
-        <div class="flex gap-5 pt-2">
-          <div class="pt-1.5"><div class="w-3 h-3 rounded-full bg-slate-300 dark:bg-slate-600"></div></div>
-          <div>
-            <h3 class="font-semibold text-slate-900 dark:text-white mb-0.5">Education · University of Central Florida</h3>
-            <p class="text-sm text-slate-500 dark:text-slate-400">Ph.D. Mathematics (Statistics &amp; Data Science) · Aug 2022 – Present</p>
-            <p class="text-sm text-slate-500 dark:text-slate-400">M.S. Mathematics · Aug 2022 – Aug 2024</p>
-          </div>
-        </div>
+      <h3 class="mt-4 mb-5 text-xs font-semibold uppercase tracking-widest text-slate-400">Education</h3>
+      <div class="grid sm:grid-cols-3 gap-4">
+        <div class="edu"><p class="edu-deg">Ph.D., Applied Mathematics</p><p class="edu-sch">University of Central Florida</p><p class="edu-dt">Aug 2022 – Aug 2027 (expected) · Advisor: Prof. Marianna Pensky</p></div>
+        <div class="edu"><p class="edu-deg">M.S., Applied Mathematics</p><p class="edu-sch">University of Central Florida</p><p class="edu-dt">Aug 2022 – Aug 2024</p></div>
+        <div class="edu"><p class="edu-deg">B.S., Applied Mathematics and Physics</p><p class="edu-sch">Moscow Institute of Physics and Technology (MIPT)</p><p class="edu-dt">Sep 2018 – Jun 2022 · Moscow, Russia</p></div>
       </div>
     </div>
   </section>
@@ -304,7 +323,7 @@ const skills = [
     <div class="max-w-5xl mx-auto flex flex-wrap justify-between items-center gap-6">
       <div>
         <p class="font-semibold text-white mb-0.5">Abdulla Toleugazin</p>
-        <p class="text-sm text-slate-400">PhD Candidate · Mathematics · UCF</p>
+        <p class="text-sm text-slate-400">PhD Candidate · Applied Mathematics · UCF</p>
         <a href="mailto:abdulla.toleugazin@ucf.edu" class="text-sm text-slate-500 hover:text-white mt-1 inline-block">abdulla.toleugazin@ucf.edu</a>
       </div>
       <div class="flex gap-5 text-sm text-slate-400">
@@ -336,6 +355,11 @@ const skills = [
   .stat dt { @apply font-mono text-[11px] uppercase tracking-wider text-slate-500 mb-1; }
   .stat dd { @apply text-sm text-slate-200 font-medium; }
   .timeline-item { @apply flex gap-5 pb-10; }
+  .exp-list { @apply text-slate-600 dark:text-slate-400 text-sm space-y-1.5 list-disc list-outside ml-4; }
+  .edu { @apply rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 p-4; }
+  .edu-deg { @apply font-semibold text-sm text-slate-900 dark:text-white; }
+  .edu-sch { @apply text-sm text-slate-600 dark:text-slate-300 mt-0.5; }
+  .edu-dt { @apply text-xs text-slate-400 mt-1; }
   .timeline-dot { @apply mt-1.5 w-3 h-3 rounded-full bg-blue-600 shrink-0 relative; }
   .timeline-dot::after {
     content: '';

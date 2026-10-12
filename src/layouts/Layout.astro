@@ -5,15 +5,19 @@ interface Props {
 }
 const {
   title,
-  description = 'Abdulla Toleugazin — PhD candidate in Mathematics (Statistics & Data Science) at UCF. Spectral methods for multilayer networks, statistical validation, and systematic trading research.',
+  description = 'Abdulla Toleugazin — PhD candidate in Applied Mathematics at UCF (B.S., MIPT). Spectral methods for multilayer networks, statistical validation, and systematic trading research.',
 } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site).toString();
 const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Abdulla Toleugazin',
-  jobTitle: 'PhD Candidate in Mathematics',
+  jobTitle: 'PhD Candidate in Applied Mathematics',
   affiliation: { '@type': 'CollegeOrUniversity', name: 'University of Central Florida' },
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: 'University of Central Florida' },
+    { '@type': 'CollegeOrUniversity', name: 'Moscow Institute of Physics and Technology' },
+  ],
   email: 'mailto:abdulla.toleugazin@ucf.edu',
   url,
   sameAs: ['https://github.com/abdutlgz', 'https://www.linkedin.com/in/abdutlgz/'],
