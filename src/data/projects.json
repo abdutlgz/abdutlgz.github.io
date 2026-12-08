@@ -9,20 +9,80 @@
         "Simulations with few wide and many narrow layers: roughly 3–5× lower clustering/classification error than all-layer refinement",
         "Presented at NetSci 2026 and the 51st NY State Regional Graduate Mathematics Conference"
       ],
-      "tags": ["Spectral methods", "Network science", "Semi-supervised learning", "MATLAB"],
-      "links": [{ "label": "Code", "href": "https://github.com/abdutlgz/multilayer-clustering" }]
+      "tags": [
+        "Spectral methods",
+        "Network science",
+        "Semi-supervised learning",
+        "MATLAB"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/abdutlgz/multilayer-clustering"
+        }
+      ]
+    },
+    {
+      "title": "SIG Predictions Cup 2026 Trading Bot",
+      "kind": "Susquehanna (SIG) prediction-market competition · solo",
+      "summary": "A live multi-strategy bot for ~237 midterm-election markets. It used Polymarket mid-prices as fair value, cross-checked against Kalshi, and traded where SIG's play-money market compressed prices toward 50%.",
+      "highlights": [
+        "Rank 111 of 1,969 (top 6%)",
+        "Seven strategies backtested; lead-lag rejected as negative after costs",
+        "Automated election-night mode: 490 trades in 83 markets, running on a Google Cloud VM with systemd timers"
+      ],
+      "tags": [
+        "Python",
+        "Prediction markets",
+        "Backtesting",
+        "Google Cloud"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/abdutlgz/sig-predictions-cup"
+        }
+      ]
+    },
+    {
+      "title": "Sports Prediction-Market Research",
+      "kind": "Ongoing, weekly",
+      "summary": "Testing whether NBA, NFL and Kalshi prices are miscalibrated, judged against closing prices.",
+      "highlights": [
+        "About 270 pre-registered tests with multiple-testing correction, plus an independent re-run that reproduced every headline number",
+        "Player-prop models scored against the near-close price with paired log loss and game-clustered bootstrap intervals; 1,000+ feature combinations screened, null results recorded",
+        "One execution-side lead in a forward paper test"
+      ],
+      "tags": [
+        "Python",
+        "Calibration",
+        "Multiple testing",
+        "Kalshi"
+      ],
+      "links": []
     },
     {
       "title": "8-K Event-Driven Systematic Trading",
-      "kind": "Gator Quant Hacks 2026 · Systematic Trading track",
+      "kind": "Gator Quant Hacks 2026 · Systematic Trading track · team project",
       "summary": "A market-neutral strategy that shorts companies after they file acquisition-agreement 8-Ks, found by a pre-registered, multiple-testing-controlled search over 165 event configurations.",
       "highlights": [
         "Out-of-sample Sharpe 0.82 net of costs and borrow, chosen on in-sample data only and run once",
         "Random-date placebo beaten 100 of 100 times; beta to the S&P 500 ≈ 0",
         "32 pre-registered hypotheses reported, including every failure, with a nine-pitfall statistical audit"
       ],
-      "tags": ["Python", "Event studies", "Multiple testing", "Backtesting", "Massive API"],
-      "links": [{ "label": "Code & quant note", "href": "https://github.com/abdutlgz/Systematic_trading" }]
+      "tags": [
+        "Python",
+        "Event studies",
+        "Multiple testing",
+        "Backtesting",
+        "Massive API"
+      ],
+      "links": [
+        {
+          "label": "Code & quant note",
+          "href": "https://github.com/abdutlgz/Systematic_trading"
+        }
+      ]
     },
     {
       "title": "CutoverGuard",
@@ -33,14 +93,41 @@
         "15-table Lakeflow bronze → silver → gold pipeline ending in a single BLOCKED / READY decision",
         "The failing gate stops promotion automatically; the corrected migration promotes all 7.5M rows"
       ],
-      "tags": ["Databricks", "Lakeflow", "SQL", "Python", "Data quality"],
-      "links": [{ "label": "Code", "href": "https://github.com/abdutlgz/CutoverGuard" }]
+      "tags": [
+        "Databricks",
+        "Lakeflow",
+        "SQL",
+        "Python",
+        "Data quality"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/abdutlgz/CutoverGuard"
+        }
+      ]
     }
   ],
   "more": [
-    { "title": "BlueSky NetSci Hackathon", "summary": "Spectral clustering and Louvain community detection on a starter-pack network reaching 1.8M accounts and 10.6M memberships.", "href": "https://github.com/abdutlgz/BlueSky_NetSci_Hackathon" },
-    { "title": "Medlaunch Graph Challenge", "summary": "Python/PyMongo graph layer over healthcare quality data: reference validation, multi-hop queries, similarity edges, connected components.", "href": "https://github.com/abdutlgz/medlaunch-graph-challenge" },
-    { "title": "FedProx-Share", "summary": "Federated learning algorithm extending FedProx.", "href": "https://github.com/abdutlgz/FedProx-Share" },
-    { "title": "DIMPLE", "summary": "Directed research with Prof. Marianna Pensky.", "href": "https://github.com/abdutlgz/DIMPLE" }
+    {
+      "title": "BlueSky NetSci Hackathon",
+      "summary": "Spectral clustering and Louvain community detection on a starter-pack network reaching 1.8M accounts and 10.6M memberships.",
+      "href": "https://github.com/abdutlgz/BlueSky_NetSci_Hackathon"
+    },
+    {
+      "title": "Medlaunch Graph Challenge",
+      "summary": "Python/PyMongo graph layer over healthcare quality data: reference validation, multi-hop queries, similarity edges, connected components.",
+      "href": "https://github.com/abdutlgz/medlaunch-graph-challenge"
+    },
+    {
+      "title": "FedProx-Share",
+      "summary": "Federated learning algorithm extending FedProx.",
+      "href": "https://github.com/abdutlgz/FedProx-Share"
+    },
+    {
+      "title": "DIMPLE",
+      "summary": "Directed research with Prof. Marianna Pensky.",
+      "href": "https://github.com/abdutlgz/DIMPLE"
+    }
   ]
 }
