@@ -76,13 +76,30 @@
       "highlights": [
         "About 270 pre-registered tests with multiple-testing correction, plus an independent re-run that reproduced every headline number",
         "Player-prop models scored against the near-close price with paired log loss and game-clustered bootstrap intervals; 1,000+ feature combinations screened, null results recorded",
-        "One execution-side lead in a forward paper test"
+        "One execution-side lead in a forward paper test, plus a daily server-scheduled paper ledger (with fees) that judges frozen candidate rules on new games only"
       ],
       "tags": [
         "Python",
         "Calibration",
         "Multiple testing",
         "Kalshi"
+      ],
+      "links": []
+    },
+    {
+      "title": "Soccer Recruitment Analytics",
+      "kind": "Independent research",
+      "summary": "Two studies on public European football data: forecasting which young, low-minute players break through, and measuring what a cruciate-ligament tear costs a starter.",
+      "highlights": [
+        "Scouting watchlist: rolling logistic regressions trained only on other leagues and earlier seasons; a training audit reproduced all 727 probabilities",
+        "Across eight leagues, 60 breakthroughs in 145 review slots vs. 48 for total minutes alone and 34.3 for random picks; head-to-head difference not significant (p = 0.28)",
+        "Injury pricing: across 184 matched ACL-tear seasons, 73.4% of established starters fell below 80% of baseline starts in both following seasons vs. 48.2% of matched peers"
+      ],
+      "tags": [
+        "Python",
+        "Logistic regression",
+        "Matched cohorts",
+        "Sports analytics"
       ],
       "links": []
     },
