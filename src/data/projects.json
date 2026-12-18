@@ -23,6 +23,31 @@
       ]
     },
     {
+      "title": "EDGAR Event Trader",
+      "kind": "Live systematic trading system · solo · paper trading on Alpaca",
+      "summary": "An end-to-end system that turns free SEC 8-K filings into trades. It ingests EDGAR daily, classifies new acquisition agreements with an auditable text-rule classifier, and shorts the acquirer with an SPY beta hedge, running every trading day on a Google Cloud VM.",
+      "highlights": [
+        "Free SEC data matched a paid-label benchmark: Sharpe 0.93 in-sample (vs 0.98) and 1.28 out-of-sample (vs 0.82)",
+        "Market-neutral: beta 0.07 to SPY, 9% max drawdown vs SPY's 25% (2022–2025)",
+        "Pre-registered tests, including a rejected rule; caught survivorship bias and stale share-count bugs",
+        "120k filings backfilled; risk checks, kill switch, paper-only broker guard, 21 tests"
+      ],
+      "tags": [
+        "Python",
+        "SEC EDGAR",
+        "NLP rules",
+        "Alpaca API",
+        "Backtesting",
+        "Google Cloud"
+      ],
+      "links": [
+        {
+          "label": "Code",
+          "href": "https://github.com/abdutlgz/edgar-event-trader"
+        }
+      ]
+    },
+    {
       "title": "SIG Predictions Cup 2026 Trading Bot",
       "kind": "Susquehanna (SIG) prediction-market competition · solo",
       "summary": "A live multi-strategy bot for ~237 midterm-election markets. It used Polymarket mid-prices as fair value, cross-checked against Kalshi, and traded where SIG's play-money market compressed prices toward 50%.",
